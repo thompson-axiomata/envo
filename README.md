@@ -1,3 +1,21 @@
+## Environment Ontology · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#envo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/envo/) · [Publisher resource](https://github.com/EnvironmentOntology/envo)
+
+Describe the environment of a specimen. A chemical in a sample and the environmental material containing it need separate identifiers.
+
+```mermaid
+flowchart LR
+    A["Lake"] -->|"contains"| B["Water sample material"]
+    B -->|"surrounds"| C["Microorganism"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [EnvironmentOntology/envo](https://github.com/EnvironmentOntology/envo) at [`6a67073914`](https://github.com/EnvironmentOntology/envo/commit/6a6707391416c73ea6f2edd98f54ad05594d2e6f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 [![CI](https://github.com/EnvironmentOntology/envo/actions/workflows/qc.yml/badge.svg)](https://github.com/EnvironmentOntology/envo/actions/workflows/qc.yml)
 [![DOI](https://zenodo.org/badge/13996/EnvironmentOntology/envo.svg)](https://zenodo.org/badge/latestdoi/13996/EnvironmentOntology/envo)
 
