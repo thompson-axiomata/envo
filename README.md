@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [EnvironmentOntology/envo](https://github.com/EnvironmentOntology/envo) at [`6a67073914`](https://github.com/EnvironmentOntology/envo/commit/6a6707391416c73ea6f2edd98f54ad05594d2e6f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [EnvironmentOntology/envo](https://github.com/EnvironmentOntology/envo) at [`6a67073914`](https://github.com/EnvironmentOntology/envo/commit/6a6707391416c73ea6f2edd98f54ad05594d2e6f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
