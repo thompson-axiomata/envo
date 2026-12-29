@@ -1,8 +1,12 @@
-## Environment Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Environment Ontology · Independent study guide
 
 [Explore Environment Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#envo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#envo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/envo/) · [Publisher resource](https://github.com/EnvironmentOntology/envo)
 
 2026-10-23 · ENVO. Release OWL, including its embedded imports. [Publisher source](https://raw.githubusercontent.com/EnvironmentOntology/envo/v2026-10-23/envo.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Environment Ontology (ENVO) architecture: top level, reused ontologies, domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/envo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/envo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Environment Ontology, 32 of its best-connected classes"></a></p>
 
