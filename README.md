@@ -24,6 +24,8 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
+**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer. RootViewer is a Thompson Axiomata project, owned by Brent Thompson. Its plant profiles use ENVO classes for soil types such as loam.
+
 This Thompson Axiomata fork follows [EnvironmentOntology/envo](https://github.com/EnvironmentOntology/envo) at [`6a67073914`](https://github.com/EnvironmentOntology/envo/commit/6a6707391416c73ea6f2edd98f54ad05594d2e6f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 <p><img src="https://raw.githubusercontent.com/thompson-axiomata/envo/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=envo">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=envo">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=envo">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=envo">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=envo">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=envo">Book a call</a></p>
