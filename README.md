@@ -4,6 +4,16 @@
 
 2026-10-23 · ENVO. Release OWL, including its embedded imports. [Publisher source](https://raw.githubusercontent.com/EnvironmentOntology/envo/v2026-10-23/envo.owl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/envo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/envo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Environment Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/envo/) · 4,007 classes, 24 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/envo.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/envo> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/envo/> |
+| **License** | [CC0 1.0](https://obofoundry.org/ontology/envo.html) |
+
 Describe the environment of a specimen. A chemical in a sample and the environmental material containing it need separate identifiers.
 
 ```mermaid
@@ -17,6 +27,8 @@ flowchart LR
 **Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer. RootViewer is a Thompson Axiomata project, owned by Brent Thompson. Its plant profiles use ENVO classes for soil types such as loam.
 
 This Thompson Axiomata fork follows [EnvironmentOntology/envo](https://github.com/EnvironmentOntology/envo) at [`6a67073914`](https://github.com/EnvironmentOntology/envo/commit/6a6707391416c73ea6f2edd98f54ad05594d2e6f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/envo/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=envo">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=envo">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=envo">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=envo">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=envo">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=envo">Book a call</a></p>
 
 ---
 
