@@ -1,6 +1,6 @@
 ## Environment Ontology · Independent study guide
 
-[Explore Environment Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#envo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#envo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/envo/) · [Publisher resource](https://github.com/EnvironmentOntology/envo)
+[Explore Environment Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#envo-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#envo-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/envo/) · [Publisher resource](https://github.com/EnvironmentOntology/envo) · [Official documentation](https://obofoundry.org/ontology/envo.html)
 
 2026-10-23 · ENVO. Release OWL, including its embedded imports. [Publisher source](https://raw.githubusercontent.com/EnvironmentOntology/envo/v2026-10-23/envo.owl)
 
