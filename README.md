@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer by Thompson Axiomata. Its plant profiles use ENVO classes for soil types such as loam.
+**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer. RootViewer is a Thompson Axiomata project, owned by Brent Thompson. Its plant profiles use ENVO classes for soil types such as loam.
 
 This Thompson Axiomata fork follows [EnvironmentOntology/envo](https://github.com/EnvironmentOntology/envo) at [`6a67073914`](https://github.com/EnvironmentOntology/envo/commit/6a6707391416c73ea6f2edd98f54ad05594d2e6f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
